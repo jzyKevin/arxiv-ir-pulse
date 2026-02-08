@@ -1,0 +1,38 @@
+{
+  "name": "arxiv-ir-pulse",
+  "version": "1.0.0",
+  "description": "智能追踪 ArXiv 信息检索领域最新论文，AI 驱动的学术文献推送系统",
+  "type": "module",
+  "author": "Zhouyang Jin<sjtujzy@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jzyKevin/arxiv-ir-pulse.git"
+  },
+  "keywords": [
+    "arxiv",
+    "information-retrieval",
+    "ai",
+    "llm",
+    "research",
+    "papers",
+    "academic"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.563.0",
+    "react-dom": "^19.2.4",
+    "@google/genai": "^1.40.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

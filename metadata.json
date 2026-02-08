@@ -1,0 +1,5 @@
+{
+  "name": "ArXiv CS.IR Pulse",
+  "description": "A specialized literature tracking tool for Information Retrieval (cs.IR) researchers. Features daily paper fetching from ArXiv, AI-powered summarization using Gemini, and a newsletter composer.",
+  "requestFramePermissions": []
+}
