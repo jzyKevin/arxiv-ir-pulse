@@ -163,11 +163,11 @@ export function getCacheSize(): number {
 // 例如: "https://api.openai.com/v1/chat/completions"
 // 例如: "https://api.deepseek.com/v1/chat/completions"
 // 例如: "http://localhost:11434/v1/chat/completions"
-const API_ENDPOINT = "https://api2.aigcbest.top/v1/chat/completions"; 
+const API_ENDPOINT = "https://api"; 
 
 // 2. 您的 API Key (⚠️ 请替换为您自己的 API Key)
 // 如果是本地 Ollama 通常不需要，留空即可
-const API_KEY = "sk-BSq01Is8nQmwFSsCA2M4uExHeG2LFpNiX3O9XRwjCDfIXrhh"; // ⚠️ 请替换！
+const API_KEY = "sk-";
 
 // 3. 模型名称
 const MODEL_NAME = "gpt-5-nano"; // 或者 "deepseek-chat", "llama3" 等
